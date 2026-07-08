@@ -1,0 +1,13 @@
+{
+ "tolerance_m": 0.15,
+ "precision_pct": 84.1,
+ "completeness_pct": 51.69,
+ "similarity_pct": 64.02,
+ "coverage_all_pct": 10.69,
+ "rmse_m": 0.153,
+ "mean_dist_m": 0.1107,
+ "p95_dist_m": 0.2464,
+ "n_mesh_samples": 200000,
+ "n_structural_points": 413031,
+ "n_cloud_points": 2000000
+}
