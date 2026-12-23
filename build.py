@@ -6,8 +6,8 @@ from data import *
 
 OUT = "site"
 SITE = "https://rxlogix-platform.vercel.app"
-LOGO = "https://rxlogix.com/wp-content/themes/rxlogix-theme/assets/images/home/color-logo.png"
-LOGO_W = "https://rxlogix.com/wp-content/uploads/2025/11/logo-footer-1.png"
+LOGO = "/assets/rxlogix-logo.png"
+LOGO_W = "/assets/rxlogix-logo-white.png"
 VER = "7"
 E = html.escape
 MOD = {m["slug"]: m for m in MODULES}
@@ -291,7 +291,7 @@ def home(L):
 '''
     film = film_modal(L)
     page(L, "/", t("Drug safety platform","医薬品安全性プラットフォーム"), t("RxLogix powers pharmacovigilance: case management, safety reporting and signal detection on one AI platform, PVOne.AI.","RxLogixはファーマコビジランスを支えます。症例管理、安全性報告、シグナル検出を一つのAIプラットフォームで。"), body+film, kind="home",
-         jsonld={"@context":"https://schema.org","@type":"Organization","name":"RxLogix Corporation","url":"https://rxlogix.com","logo":LOGO,"foundingDate":"2010","description":"Pharmacovigilance technology company"},
+         jsonld={"@context":"https://schema.org","@type":"Organization","name":"RxLogix Corporation","url":"https://rxlogix.com","logo":SITE+LOGO,"foundingDate":"2010","description":"Pharmacovigilance technology company"},
          translated=True, scripts='<script src="/assets/hero.js?v='+VER+'" defer></script>')
 
 def fmtdate(d):
