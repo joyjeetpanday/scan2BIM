@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /qa/
+Disallow: /confirmation/
+Sitemap: https://rxlogix-platform.vercel.app/sitemap.xml
