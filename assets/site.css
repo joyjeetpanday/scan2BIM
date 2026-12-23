@@ -368,7 +368,7 @@ details>summary{cursor:pointer}
 /* footer */
 .ftr{background:var(--ink);color:#d3dbe0;padding:64px 0 28px;margin-top:0}
 .fgrid{display:grid;grid-template-columns:1.4fr repeat(4,1fr);gap:32px}
-.fbrand p{font-size:.92rem;color:#a8b5bd;margin:16px 0 20px;max-width:20em}
+.fbrand img{background:#fff;padding:8px 12px;border-radius:12px;box-sizing:content-box;height:44px;width:auto}.fbrand p{font-size:.92rem;color:#a8b5bd;margin:16px 0 20px;max-width:20em}
 .fh{font:700 .78rem var(--bd);letter-spacing:.1em;text-transform:uppercase;color:#fff;margin-bottom:12px}
 .ftr ul{list-style:none;margin:0;padding:0}.ftr li a{display:block;padding:5px 0;text-decoration:none;font-size:.92rem;color:#c0cbd1}.ftr li a:hover{color:#fff}
 .flegal{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);font-size:.9rem}

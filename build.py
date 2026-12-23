@@ -7,8 +7,8 @@ from data import *
 OUT = "site"
 SITE = "https://rxlogix-platform.vercel.app"
 LOGO = "/assets/rxlogix-logo.png"
-LOGO_W = "/assets/rxlogix-logo-white.png"
-VER = "7"
+LOGO_W = "/assets/rxlogix-logo.png"
+VER = "8"
 E = html.escape
 MOD = {m["slug"]: m for m in MODULES}
 DOM = {d["slug"]: d for d in DOMAINS}
